@@ -1,0 +1,43 @@
+body{
+    margin: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    
+}
+
+.Contenedor{
+    background-color:white;
+    color: blue;
+    width: 250px;
+    height: 180px;
+    
+}
+
+.foto{
+
+width: 150px;
+ height: 120px;
+ background-color: rgb(70, 159, 236);
+ color: white;
+ display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: none;
+  text-align:center;
+  
+ 
+
+ 
+}
+.perfil{
+  color: gray;
+  background-color: blue;
+  font-size:20px;
+   text-align:center;
+  width: 152px;
+  color: white;
+
+  
+
+} 
